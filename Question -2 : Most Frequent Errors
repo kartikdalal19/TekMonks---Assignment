@@ -1,0 +1,27 @@
+def most_freq(n,li,k):
+  freq={}
+  list1=[]
+  for item in li:
+    item=item.lower()
+    freq[item]= freq.get(item,0)+1
+    if item not in list1:
+      list1.append(item)
+
+  for i in range(0,len(list1)):
+    for j in range(0, len(list1)-i-1):
+      if (freq[list1[j]] < freq[list1[j+1]] or
+                (freq[list1[j]] == freq[list1[j+1]] and
+                 list1[j] > list1[j+1])):
+                        list1[j], list1[j+1] = list1[j+1], list1[j]
+
+  for i in range(0,k):
+    print(list1[i].upper(),freq.get(list1[i]))
+  
+
+li_input=['E500','E404','E500','E401','E404','E500','E401','E404']
+num_elements=8
+k=2
+
+
+
+most_freq(num_elements,li_input,k)
