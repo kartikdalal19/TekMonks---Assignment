@@ -1,0 +1,33 @@
+
+def atm_dis(li,n):
+ for item in li:
+   if item>0 and item%100==0 and item<=20000:
+     five_note=0
+     two_note=0
+     one_note=0
+
+     while(item>=500):
+       five_note= five_note+1
+       item=item-500
+       
+     while(item>=200):
+       two_note= two_note+1
+       item=item-200
+
+     while(item>=100):
+       one_note= one_note+1
+       item=item-100
+
+     print("Notes  amount are : ","500 : ",five_note, "200: ", two_note,"100: ",one_note)
+
+   else:
+    print("INVALID AMOUNT")
+
+list1=[1800,600,250,2500]
+nn=4
+
+
+
+atm_dis(list1,nn)
+
+   
