@@ -18,10 +18,12 @@ def most_freq(n,li,k):
     print(list1[i].upper(),freq.get(list1[i]))
   
 
-li_input=['E500','E404','E500','E401','E404','E500','E401','E404']
-num_elements=8
-k=2
 
 
+# Input :
+
+li_input=['E500','E404','E500','E401','E404','E500','E401','E404']  # list of error codes
+num_elements=8  # number of elements
+k=2 # number of top frequencies to be returned
 
 most_freq(num_elements,li_input,k)
